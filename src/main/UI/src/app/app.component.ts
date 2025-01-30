@@ -49,7 +49,12 @@ export class AppComponent implements OnInit{
     onSubmit({value,valid}:{value:Roomsearch,valid:boolean}){
       this.getAll().subscribe(
 
-        rooms => {console.log(Object.values(rooms)[0]);this.rooms=<Room[]>Object.values(rooms)[0]; }
+        rooms => {console.log(Object.values(rooms)[0]);this.rooms=<Room[]>Object.values(rooms)[0];
+          this.rooms.forEach( room => { room.priceCAD = room.price; room.priceEUR = room.price})
+
+        }
+
+
 
 
       );
@@ -68,6 +73,8 @@ export class AppComponent implements OnInit{
       headers: new HttpHeaders().append('key', 'value'),
 
     }
+
+
 
       this.httpClient.post(this.postUrl, body, options)
         .subscribe(res => console.log(res));
@@ -99,6 +106,10 @@ export interface Room{
   id:string;
   roomNumber:string;
   price:string;
+  //B2
+  priceCAD:string;
+  priceEUR:string;
+  //
   links:string;
 
 }
@@ -115,6 +126,7 @@ export class ReserveRoomRequest {
     this.checkin = checkin;
     this.checkout = checkout;
   }
+
 }
 
 /*
