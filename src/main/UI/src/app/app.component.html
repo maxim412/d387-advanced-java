@@ -22,13 +22,17 @@
 <main id="wrapper">
   <div class="scene" id="welcome">
     <article class="content">
-
       <!-- B1B - Code to add French/English -->
       <div>
         <h1>{{welcomeMessageFrench$ | async}}</h1>
         <h1>{{welcomeMessageEnglish$ | async}}</h1>
       </div><br><br>
       <!-- B1B - Code to add French/English -->
+      <!-- B3B - Code to add presentation announcement -->
+      <div class="scene" id="presentation">
+        <h1>{{announcePresentation$ | async}}</h1>
+      </div><br><br>
+      <!-- B3B - Code to add presentation announcement -->
 
 
       <div class="row">
