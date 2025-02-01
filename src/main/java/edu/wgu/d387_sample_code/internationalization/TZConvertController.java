@@ -13,7 +13,7 @@ public class TZConvertController {
 
     @GetMapping("/presentation")
     public ResponseEntity announcePresentation() {
-        String announcement = "ATTENTION: There is a presentation beginning at: " + TZConvert.getTime();
+        String announcement = "ATTENTION ALL CUSTOMERS: There is an important presentation beginning at: " + TZConvert.getTime();
         return new ResponseEntity (announcement, HttpStatus.OK);
     }
 }
