@@ -19,7 +19,7 @@ public class D387SampleCodeApplication {
 	public static void main(String[] args) {
 		SpringApplication.run(D387SampleCodeApplication.class, args);
 
-		// Created threads for the welcome message in both French and English
+		// Created threads for B1B
 		WelcomeMessage welcomeMessageEnglish = new WelcomeMessage(Locale.US);
 		Thread englishWelcomeThread = new Thread(welcomeMessageEnglish);
 		englishWelcomeThread.start();

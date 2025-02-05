@@ -22,3 +22,5 @@ public class WelcomeMessage implements Runnable {
         System.out.println( "Thread verification: " + getWelcomeMessage() + ", ThreadID: " + Thread.currentThread().getId() );
     }
 }
+
+// B1B
