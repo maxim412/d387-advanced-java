@@ -38,7 +38,7 @@ export class AppComponent implements OnInit{
 
     ngOnInit(){
 
-      // B1B - Code to print the welcome messages in both French and English on the site
+      // B1B - print the welcome messages in both French and English on the site
 
       this.welcomeMessageFrench$ = this.httpClient.get(this.baseURL + '/welcome?lang=fr-CA', {responseType: 'text'} )
       this.welcomeMessageEnglish$ = this.httpClient.get(this.baseURL + '/welcome?lang=en-US', {responseType: 'text'} )
