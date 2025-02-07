@@ -1,0 +1,11 @@
+C3
+
+My choice of cloud service provider will be the Azure cloud environment by Microsoft.
+Since Azure allows you to create custom Docker containers without you giving it a server to run it on, Azure will work well for this.
+So I will first create the docker container.
+Then, I will package my project in Intellij using Maven, which will create a .jar file.
+Next, I will copy that .jar file into a base image which includes the Java environment for its runtime.
+Moreover, I would edit the settings and code to make the app openable on localhost:8080.
+I would then check that the app is working, and if it is, I will put the container into an Azure Container Registry.
+Once there, I can launch the container application in an Azure Container instance.
+That will allow the app to be deployed in the cloud.
